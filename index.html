@@ -22,6 +22,9 @@ $(document).ready(function(){
 </script>
   <style>
   html,body,h1,h2,h3,h4,h5,h6 {font-family:"Roboto",sans-serif}
+  p {
+    font-size: 18px;
+  }
   #A {
     color: blue;
   }
@@ -33,10 +36,11 @@ $(document).ready(function(){
   }
   .w3-sidebar {
     z-index:3;
-    width:250px;
+    width:200px;
     top:43px;
     bottom:0;
     height:inherit;
+    color: green;
   }
 
   .content-grid {
@@ -54,6 +58,10 @@ $(document).ready(function(){
     text-align: center;
     color: white;
   }
+  #animals {
+    font-weight: bold;
+    
+    }
   </style>
 </head>
 <body>
@@ -74,7 +82,7 @@ $(document).ready(function(){
     style="margin-left:auto"
     onclick="w3_open()"
     title="Open Menu">
-      <i class="fa fa-bars"></i>
+      <i class="fa fa-bars">X</i>
     </button>
 
   </nav>
@@ -87,7 +95,7 @@ $(document).ready(function(){
   onclick="w3_close()"
   class="w3-button w3-hide-large w3-display-topright w3-xlarge"
   title="Close Menu">
-  ×
+  X
   </button>
 
   <h4 class="w3-bar-item"><b>Menu</b></h4>
@@ -100,12 +108,14 @@ $(document).ready(function(){
 onclick="w3_close()"
 style="cursor:pointer"
 title="Close side menu"
-id="myOverlay"></div>
+id="myOverlay">
+
+</div>
 
 <!-- Main Content -->
-<main class="w3-main" style="margin-left:250px">
+<main class="w3-main" style="margin-left:200px">
 
-  <section class="w3-container w3-padding-64">
+  <section class="w3-container w3-padding-32">
     <div class="content-grid">
       <div>
         <h1 class="w3-text-teal">About me:</h1>
@@ -131,14 +141,13 @@ id="myOverlay"></div>
           <br>
           Including:
             <ul>
-              <li>Dogs</li>
-              <li>Cats</li>
-              <li>Fish</li>
-              <li>Reptiles</li>
-              <li>Pigs</li>
-              <li>Chickens and other fowl</li>
-              <li>Pigs</li>
-              <li>Any many more! If you do not see your pet listed, please contact me and I will let you know if I can offer my services.</li>
+              <li id="animals">Dogs</li>
+              <li id="animals">Cats</li>
+              <li id="animals">Fish</li>
+              <li id="animals">Reptiles</li>
+              <li id="animals">Pigs</li>
+              <li id="animals">Chickens and other fowl</li>              <li id="animals">Pigs</li>
+              <li id="animals">Any many more! If you do not see your pet listed, please contact me and I will let you know if I can offer my services.</li>
             </ul>
             If your pet has specific needs, don't worry! My time at furkids has taught me how to handle many situations: medicating dogs, aggressive/fearful/reactive dogs, hearing or seeing impaired dogs. I have worked with strays, pets from abusive situations, hoarding cases, and all manner of behavioral issues.
             If that doesn't convince you, I am also my neighborhood's go-to pet sitter, I sit for 4 dogs and 6 cats around the roswell area.  
@@ -178,7 +187,7 @@ id="myOverlay"></div>
       </aside>
     </div>
   </section>
-  <section class="w3-container w3-padding-64">
+  <section class="w3-container w3-padding-32">
     <div class="content-grid">
       <div>
         <h1 class="w3-text-teal">FAQ</h1>
