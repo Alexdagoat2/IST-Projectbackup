@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Alex's pet sitting!</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+  <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+
+</script>
+  <style>
+  html,body,h1,h2,h3,h4,h5,h6 {font-family:"Roboto",sans-serif}
+  p {
+    font-size: 18px;
+  }
+  #A {
+    color: blue;
+  }
+  #Q {
+    color: green;
+  }
+  h4 {
+    color: blue;
+  }
+  .w3-sidebar {
+    z-index:3;
+    width:200px;
+    top:43px;
+    bottom:0;
+    height:inherit;
+    background-color: green;
+  }
+
+  .content-grid {
+    display:grid;
+    grid-template-columns:minmax(0,2fr) minmax(220px,1fr);
+    gap:24px;
+  }
+
+  @media (max-width:600px) {
+  .content-grid {
+    grid-template-columns:1fr;
+  }
+  }
+  .footer {
+    text-align: center;
+    color: white;
+    background-color: rgb(5, 34, 5);
+  }
+  #animals {
+    font-weight: bold;
+    
+    }
+  #menu {
+    color: black;
+  }
+  #link {
+    color: blue;
+  }
+  w3-button {
+    color: black;
+  }
+  w3-sidebar {
+    background-color: green;
+  }
+  w3-bar-item {
+    color: black;
+    background-color: green;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <nav class="w3-flex w3-theme w3-large">
+
+    <a href="#" class="w3-button w3-theme-l1">Logo</a>
+
+    <div class="w3-flex w3-hide-small">
+      <a href="About.html" class="w3-button w3-hover-white">About</a>
+      <a href="mailto:you@https://2000076452@fcstu.org" class="w3-button w3-hover-white">Contact</a>
+    </div>
+
+    <button
+    class="w3-button w3-hide-large w3-theme-l1"
+    style="margin-left:auto"
+    onclick="w3_open()"
+    title="Open Menu">
+      <i class="fa fa-bars">X</i>
+    </button>
+
+  </nav>
+</div>
+
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-large w3-theme-l5 w3-animate-left" id="mySidebar">
+
+  <button
+  onclick="w3_close()"
+  class="w3-button w3-hide-large w3-display-topright w3-xlarge"
+  title="Close Menu">
+  X
+  </button>
+
+  <h4 class="w3-bar-item" id="menu"><b>Menu</b></h4>
+
+  <a id="link" class="w3-bar-item w3-button w3-hover-black" href="https://furkids.org/dog-adoptions/">Furkids adoptions</a>
+</nav>
+
+<!-- Overlay -->
+<div class="w3-overlay w3-hide-large"
+onclick="w3_close()"
+style="cursor:pointer"
+title="Close side menu"
+id="myOverlay">
+
+</div>
+
+<!-- Main Content -->
+<main class="w3-main" style="margin-left:200px">
+
+  <section class="w3-container w3-padding-32">
+    <div class="content-grid">
+      <div>
+        
+        </p>
+      </div>
+
+      <aside>
+        <img class="w3-border w3-padding-small w3-padding-0 w3-center" src="nyx.jpeg" style="width:400px; height:400px;">
+      </aside>
+    </div>
+  </section>
+
+  <section class="w3-container">
+    <div class="content-grid">
+      <div>
+       
+      </div>
+
+      <aside>
+          <img class="w3-border w3-padding-small w3-padding-0 w3-center" src="Bradley.jpeg" style="width:400px; height: 400px;">
+      </aside>
+    </div>
+  </section>
+
+  <section class="w3-container w3-padding-64">
+    <div class="content-grid">
+      <div>
+       
+      </div>
+
+      <aside>
+        <img class="w3-border w3-padding-small w3-padding-0 w3-center" src="walter.jpeg" style="width:250px; height: 250px;">
+        <img class="w3-border w3-padding-small w3-padding-0 w3-center" src="dogs.jpeg" style="width:250px; height:250px;">
+      </aside>
+    </div>
+  </section>
+  <section class="w3-container w3-padding-32">
+    <div class="content-grid">
+      <div>
+        <h1 class="w3-text-teal">FAQ</h1>
+       
+          <button id="hide">Hide</button>
+          <button id="show">Show Answers</button>
+      </div>
+
+      <aside>
+          <img class="w3-border w3-padding-small w3-padding-0 w3-center" src="pups.jpeg" style="width:500px; height: 400px;">
+      </aside>
+    </div>
+  </section>
+
+  <!-- Pagination -->
+  <div class="w3-center w3-padding-32">
+    <div class="w3-bar">
+      <a class="w3-button w3-black" href="index.html">1</a>
+      <a class="w3-button w3-hover-black" href="About.html">2</a>
+      <a class="w3-button w3-hover-black" href="PhotoGallery.html">3</a>
+      <a class="w3-button w3-hover-black" href="#">4</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="myFooter">
+
+    <div class="w3-container w3-theme-l2 w3-padding-10">
+      <h4 class="footer">Alex's pet sitting, here for you, and your pets!</h4>
+    </div>
+
+    <div class="w3-container w3-theme-l1">
+      <p>Powered by
+      <a href="https://www.w3schools.com/w3css/default.asp"
+      target="_blank">w3.css</a>
+      </p>
+    </div>
+
+  </footer>
+
+</main>
+
+<script>
+const sidebar = document.getElementById("mySidebar");
+const overlay = document.getElementById("myOverlay");
+
+$("p").show();
+
+function w3_open() {
+  sidebar.style.display = "block";
+  overlay.style.display = "block";
+}
+
+function w3_close() {
+  sidebar.style.display = "none";
+  overlay.style.display = "none";
+}
+</script>
+
+</body>
+</html>
